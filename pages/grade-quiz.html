@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تصحیح آزمون</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="app-container header-content">
+        <a href="../index.html" class="logo">نام برنامک</a>
+
+        <nav class="main-nav">
+            <a href="../index.html">خانه</a>
+            <a href="collections.html">مجموعه‌ها</a>
+            <a href="quiz.html">آزمون‌ها</a>
+        </nav>
+
+        <button id="theme-toggle" class="btn-primary-custom">
+            تغییر تم
+        </button>
+    </div>
+</header>
+
+<main class="container page-section grade-quiz-page">
+
+    <h1 class="section-title">پنل تصحیح آزمون</h1>
+
+    <!-- اطلاعات آزمون -->
+    <section class="card-box mb-section">
+        <h2 class="card-title" id="grade-quiz-title">
+            تصحیح پاسخ‌های شرکت‌کننده
+        </h2>
+
+        <p id="grade-quiz-info" class="text-muted-custom">
+            اطلاعات آزمون در حال بارگذاری است...
+        </p>
+
+        <div id="grade-status" class="text-muted-custom"></div>
+    </section>
+
+    <!-- فهرست سؤال‌ها و پاسخ‌ها -->
+    <section class="card-box mb-section">
+        <h2 class="card-title">پاسخ‌های شرکت‌کننده</h2>
+
+        <div id="grade-questions">
+            <!-- سؤال‌ها با جاوااسکریپت نمایش داده می‌شوند -->
+        </div>
+    </section>
+
+    <!-- جمع‌بندی نمره -->
+    <section class="card-box mb-section">
+        <h2 class="card-title">جمع‌بندی تصحیح</h2>
+
+        <p id="grade-total-points"></p>
+        <p id="grade-earned-points"></p>
+        <p id="grade-pending-count"></p>
+    </section>
+
+    <!-- تنظیمات نمایش نتیجه -->
+    <section class="card-box mb-section">
+
+        <h2 class="card-title">تنظیمات نمایش نتیجه</h2>
+
+        <p class="text-muted-custom">
+            نحوه نمایش نتیجه برای شرکت‌کننده را انتخاب کنید:
+        </p>
+
+        <label for="result-display-mode">
+            نحوه نمایش نتیجه
+        </label>
+
+        <select
+            id="result-display-mode"
+            class="form-control-custom">
+
+            <option value="score_only">
+                فقط نمره نهایی
+            </option>
+
+            <option value="score_and_review">
+                نمره همراه بررسی پاسخ‌ها
+            </option>
+
+            <option value="hidden">
+                عدم نمایش نتیجه
+            </option>
+
+        </select>
+
+        <hr>
+
+        <!-- حدنصاب قبولی -->
+        <h3 class="card-title">حدنصاب قبولی</h3>
+
+        <label>
+            <input
+                type="checkbox"
+                id="passing-score-enabled">
+
+            تعیین حدنصاب قبولی
+        </label>
+
+        <div id="passing-score-container" hidden>
+
+            <label for="passing-score">
+                حداقل نمره قبولی
+            </label>
+
+            <input
+                type="number"
+                id="passing-score"
+                class="form-control-custom"
+                min="0"
+                step="0.25"
+                placeholder="مثلاً 12">
+
+        </div>
+
+        <hr>
+
+        <!-- مدیریت نمایش نتیجه -->
+        <h3 class="card-title">مدیریت انتشار نتیجه</h3>
+
+        <p class="text-muted-custom">
+            می‌توانید نتیجه منتشرشده را موقتاً از دید شرکت‌کننده مخفی کنید.
+        </p>
+
+        <button
+            type="button"
+            id="toggle-result-visibility"
+            class="btn-accent"
+            hidden>
+
+            مخفی‌کردن موقت نتیجه
+
+        </button>
+
+        <p
+            id="visibility-status"
+            class="text-muted-custom">
+        </p>
+
+    </section>
+
+    <!-- دکمه‌های مدیریت تصحیح -->
+    <section class="card-box grading-actions">
+
+        <h2 class="card-title">مدیریت تصحیح و انتشار</h2>
+
+        <button
+            id="finalize-grading"
+            class="btn-primary-custom"
+            type="button">
+
+            نهایی‌کردن تصحیح
+
+        </button>
+
+        <button
+            id="publish-result"
+            class="btn-accent"
+            type="button"
+            hidden>
+
+            انتشار نتیجه برای شرکت‌کننده
+
+        </button>
+
+        <p
+            id="grade-message"
+            class="text-muted-custom mt-section">
+        </p>
+
+    </section>
+
+    <a href="../index.html" class="btn-primary-custom mt-section">
+        بازگشت به صفحه اصلی
+    </a>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/grade-quiz.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>نتیجه آزمون</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="app-container header-content">
+        <a href="../index.html" class="logo">نام برنامک</a>
+
+         <nav class="main-nav">
+            <a href="../index.html">خانه</a>
+            <a href="collections.html">مجموعه‌ها</a>
+            <a href="quiz.html">آزمون‌ها</a>
+        </nav>
+
+        <button id="theme-toggle" class="btn-primary-custom">
+            تغییر تم
+        </button>
+    </div>
+</header>
+
+<main class="container page-section result-page">
+
+    <h1 class="section-title">نتیجه آزمون</h1>
+
+    <section id="result-summary" class="card-box mb-section">
+        <h2 id="result-title" class="card-title"></h2>
+        <p id="result-score"></p>
+        <p id="result-status" class="text-muted-custom"></p>
+    </section>
+
+   <section class="card-box answers-card">
+        <h2 class="card-title">بررسی پاسخ‌ها</h2>
+        <div id="answers-review"></div>
+    </section>
+
+    <a href="../index.html" class="btn-primary-custom mt-section">
+        بازگشت به صفحه اصلی
+    </a>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/result.js"></script>
+
+</body>
+</html>

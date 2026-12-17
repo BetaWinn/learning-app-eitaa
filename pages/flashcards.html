@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>فلش‌کارت‌ها</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <header class="main-header">
+        <div class="app-container header-content">
+            <a href="../index.html" class="logo">نام برنامک</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">خانه</a>
+                <a href="collections.html">مجموعه‌ها</a>
+                <a href="quiz.html">آزمون‌ها</a>
+            </nav>
+
+            <button id="theme-toggle" class="btn-primary-custom">
+                تغییر تم
+            </button>
+        </div>
+    </header>
+
+    <main class="app-container page-section">
+
+        <h1 class="section-title" id="collection-title">
+            فلش‌کارت‌های مجموعه
+        </h1>
+
+        <div class="card-box mb-section">
+    <h2 class="card-title">ساخت فلش‌کارت جدید</h2>
+
+    <form id="flashcard-form">
+      <form id="flashcard-form">
+
+    <div class="mb-3">
+        <label for="flashcard-collection" class="form-label">
+            انتخاب مجموعه
+        </label>
+
+        <select
+            id="flashcard-collection"
+            class="form-control-custom"
+            required
+        >
+            <option value="">یک مجموعه انتخاب کن</option>
+        </select>
+    </div>
+
+    <div class="mb-3">
+        <label for="flashcard-question" class="form-label">
+            سؤال یا روی کارت
+        </label>
+
+        <input
+            type="text"
+            id="flashcard-question"
+            class="form-control-custom"
+            placeholder="سؤال را وارد کن..."
+            required
+        >
+    </div>
+
+    <div class="mb-3">
+        <label for="flashcard-answer" class="form-label">
+            پاسخ یا پشت کارت
+        </label>
+
+        <textarea
+            id="flashcard-answer"
+            class="form-control-custom"
+            rows="3"
+            placeholder="پاسخ را وارد کن..."
+            required
+        ></textarea>
+    </div>
+
+    <button type="submit" class="btn-primary-custom">
+        افزودن فلش‌کارت
+    </button>
+
+</form>
+    </form>
+</div>
+
+        <div class="card-box mb-section">
+    <h2 class="card-title">مرور فلش‌کارت‌ها</h2>
+
+    <div class="mb-3">
+    <label for="review-collection" class="form-label">
+        انتخاب مجموعه برای مرور
+    </label>
+
+    <select id="review-collection" class="form-control-custom">
+        <option value="">یک مجموعه انتخاب کن</option>
+    </select>
+</div>
+
+    <button id="start-review" class="btn-primary-custom">
+        شروع مرور
+    </button>
+
+    <div id="review-container"></div>
+</div>
+
+<div id="flashcards-container"></div>
+
+    </main>
+
+    <script src="../js/main.js"></script>
+    <script src="../js/flashcards.js"></script>
+
+</body>
+</html>

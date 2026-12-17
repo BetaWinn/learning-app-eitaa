@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>شرکت در آزمون</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header class="main-header">
+    <div class="app-container header-content">
+        <a href="../index.html" class="logo">نام برنامک</a>
+
+        <nav class="main-nav">
+            <a href="../index.html">خانه</a>
+            <a href="collections.html">مجموعه‌ها</a>
+            <a href="quiz.html">آزمون‌ها</a>
+        </nav>
+
+        <button id="theme-toggle" class="btn-primary-custom">
+            تغییر تم
+        </button>
+    </div>
+</header>
+
+  <main class="container page-section take-quiz-page">
+
+    <section id="quiz-container">
+
+        <div class="card-box mb-section">
+            <h1 id="quiz-title" class="section-title">عنوان آزمون</h1>
+            <p id="question-progress" class="text-muted-custom"></p>
+        </div>
+
+        <div id="question-container" class="card-box mb-section">
+            <!-- سؤال‌ها با JavaScript نمایش داده می‌شوند -->
+        </div>
+
+        <div class="quiz-navigation">
+            <button id="previous-question" class="btn-primary-custom">
+                سؤال قبلی
+            </button>
+
+            <button id="next-question" class="btn-primary-custom">
+                سؤال بعدی
+            </button>
+        </div>
+
+        <button id="submit-quiz" class="btn-accent mt-section">
+            پایان و ثبت آزمون
+        </button>
+
+    </section>
+
+    <section id="quiz-empty" class="card-box" hidden>
+        <h2 class="card-title">آزمونی پیدا نشد!</h2>
+        <p class="text-muted-custom">
+            ابتدا باید یک آزمون بسازی و آن را ذخیره کنی.
+        </p>
+        <a href="create-quiz.html" class="btn-primary-custom">
+            ساخت آزمون
+        </a>
+    </section>
+
+</main>
+
+<script src="../js/main.js"></script>
+<script src="../js/take-quiz.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,88 @@
+
+<!DOCTYPE html>
+<html lang="fa" dir="rtl" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>مجموعه‌های یادگیری</title>
+
+    <link rel="stylesheet" href="../css/bootstrap.min.css">
+     <link rel="stylesheet" href="../css/style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="main-header">
+        <div class="app-container header-content">
+
+            <a href="../index.html" class="logo">نام برنامک</a>
+
+            <nav class="main-nav">
+                <a href="../index.html">خانه</a>
+                <a href="collections.html">مجموعه‌ها</a>
+                <a href="quiz.html">آزمون‌ها</a>
+            </nav>
+
+            <button id="theme-toggle" class="btn-primary-custom">
+                تغییر تم
+            </button>
+
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="app-container page-section">
+
+        <h1 class="section-title">مجموعه‌های یادگیری</h1>
+
+        <div class="card-box mb-section">
+    <h2 class="card-title">ساخت مجموعه جدید</h2>
+
+    <form id="collection-form">
+        <div class="mb-3">
+            <label for="collection-name" class="form-label">نام مجموعه</label>
+            <input
+                type="text"
+                id="collection-name"
+                class="form-control-custom"
+                placeholder="مثلاً آموزش برنامه‌نویسی"
+                required
+            >
+        </div>
+
+        <div class="mb-3">
+            <label for="collection-description" class="form-label">توضیحات</label>
+            <textarea
+                id="collection-description"
+                class="form-control-custom"
+                rows="3"
+                placeholder="توضیح کوتاهی درباره این مجموعه بنویس..."
+            ></textarea>
+        </div>
+
+        <button type="submit" class="btn-primary-custom">
+            ایجاد مجموعه
+        </button>
+    </form>
+
+
+</div>
+
+<section class="mt-section">
+    <h2 class="section-title">مجموعه‌های من</h2>
+
+    <div id="collections-list" class="row g-4">
+        <!-- مجموعه‌ها با جاوااسکریپت اینجا نمایش داده می‌شوند -->
+    </div>
+</section>
+
+    </main>
+
+
+    <script src="../js/main.js"></script>
+    <script src="../js/collections.js"></script>
+
+</body>
+</html>
